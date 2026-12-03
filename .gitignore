@@ -1,0 +1,15 @@
+# virtual environment
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# CDK output
+cdk.out/
+
+# secrets
+.env
+
+# mac
+.DS_Store
